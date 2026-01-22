@@ -1,0 +1,45 @@
+[project]
+name = "x-sentinel"
+version = "0.1.0"
+description = "Sentiment + influencer monitoring on X (Indonesia-focused)"
+requires-python = ">=3.10"
+
+dependencies = [
+  "tweepy>=4.14.0",
+  "python-dotenv>=1.0.0",
+
+  "pandas>=2.2.0",
+  "numpy>=1.26.0",
+  "pyarrow>=16.0.0",
+
+  "tqdm>=4.66.0",
+  "networkx>=3.2.0",
+
+  "matplotlib>=3.8.0",
+  "plotly>=5.20.0",
+  "wordcloud>=1.9.3",
+
+  "scikit-learn>=1.4.0",
+
+  "transformers>=4.41.0",
+  "torch>=2.2.0",
+
+  "regex>=2024.5.15",
+  "streamlit>=1.36.0",
+
+  "Sastrawi>=1.0.1",
+
+  "tabulate>=0.9.0"
+  
+]
+
+[project.scripts]
+xsentinel = "xsentinel.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["xsentinel*"]
+exclude = ["data*", "scripts*"]
+
+[tool.ruff]
+line-length = 100
